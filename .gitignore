@@ -1,0 +1,7 @@
+# breath data are not published here
+Data/
+*.csv
+!docs/*.csv
+Outputs/
+__pycache__/
+.ipynb_checkpoints/
